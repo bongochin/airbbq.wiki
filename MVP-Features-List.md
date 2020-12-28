@@ -29,7 +29,7 @@ Minimum Viable Product Feature List
 
 - After the pit has been used, logged in users can leave a review based on overall rating, cleanliness, location & accuracy (5-star rating) along with a brief message to share.
 
-## 6. Production README
+## 8. Production README
 
 - Brief explanation of what the app is and does
 - How to start development environment
