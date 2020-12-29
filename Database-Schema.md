@@ -12,12 +12,6 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
-- unique index on `firstName`
-- unique index on `lastName`
-- unique index on `email`
-- Sequelize `hasMany` `Chirps` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
   
 ## `Pits`
 
@@ -34,11 +28,6 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `authorId` references `Users` table
-- index on `authorId`
-- Sequelize `belongsTo` `Users` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
   
 ## `Review`
 
@@ -46,18 +35,10 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `userId`          | integer   | not null, indexed, foreign key |
-| `chirpId`         | integer   | not null, indexed, foreign key |
+| `pitId`           | integer   | not null, indexed, foreign key |
+| `overall`         | integer   | not null, indexed, foreign key |
+| `cleanliness`     | integer   | not null, indexed, foreign key |
+| `location`        | integer   | not null, indexed, foreign key |
+| `accuracy`        | integer   | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
-
-- `userId` references `Users` table
-- `chirpId` references `Chirps` table
-- unique index on `[chirpId, userId]`
-- Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Chirps` association
-
-> unique index on `[chirpId, userId]` will only not allow a chirp to be liked by
-the same user more than once.
-
-> We don't need a separate index for `chirpId` or `userId` because the index
-on `[chirpId, userId]` adds it for us.
