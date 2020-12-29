@@ -23,6 +23,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `location`           | string    | not null                       |
 | `image`              | string    | not null                       |
 | `hours`              | string    | not null                       |
 | `numOfPits`          | integer   | not null                       |
