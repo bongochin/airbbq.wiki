@@ -5,9 +5,6 @@ airbbq, an [airbnb] clone, allows users to browse and reserve barbeque pits in p
 
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria]
-
-List of user stories for each feature and their respective acceptance criteria
 
 ## [Database Schema]
 
