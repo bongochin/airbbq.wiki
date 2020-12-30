@@ -1,4 +1,4 @@
-airbbq, an [airbnb] clone, allows users to browse and reserve barbeque pits in public parks for your outdoor gathering moments!
+airbbq, an [airbnb] clone, allows users to browse and reserve barbeque pits in all of New York City's public parks for your next best barbeque gatherings!
 
 
 ## [MVP Feature List]
