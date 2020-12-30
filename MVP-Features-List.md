@@ -23,11 +23,15 @@ Minimum Viable Product Feature List
 
 ## 5. Browse
 
-- Logged in users can enter desired date (range?) and location and browse available pits
+- Users can choose to browse pits based on location, highest review rating categories, or all pits
+
+## 6. Search
+
+- Users can specify a specific location and date to search for available pits
 
 ## 7. Review
 
-- After the pit has been used, logged in users can leave a review based on overall rating, cleanliness, location & accuracy (5-star rating) along with a brief message to share.
+- After the pit has been used, logged in users can leave a review based on overall rating, cleanliness, location & accuracy (5-star rating) along with a brief message to share
 
 ## 8. Production README
 
